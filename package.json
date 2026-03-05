@@ -1,4 +1,8 @@
 {
+  "homepage": "https://ernestponce.github.io/la1_website/",
+  "scripts": {
+    "deploy": "gh-pages -d ."
+  },
   "devDependencies": {
     "gh-pages": "^6.3.0"
   }
