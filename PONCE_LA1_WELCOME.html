@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+    <style>
+        body {
+            background: linear-gradient(45deg, #0096e7, #ffffff, #dd0000, #f8c512, #0096e7);
+            background-size: 400% 400%;
+            animation: doraMove 10s ease infinite;
+
+            font-family: "Arial Rounded MT Bold", "Helvetica Rounded", Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #0d47a1;
+            text-shadow: 2px 2px 0px white, 4px 4px 5px rgba(0,0,0,0.2);
+            flex-direction: column;
+        }
+
+        h1 {
+            font-size: 3em;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.6);
+            padding: 20px 40px;
+            border-radius: 50px;
+            border: 5px solid #0096e7;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        .bell-decoration {
+            width: 50px;
+            height: 50px;
+            background: radial-gradient(circle at 30% 30%, #ffd700, #f8c512);
+            border: 3px solid #b8860b;
+            border-radius: 50%;
+            margin-bottom: -35px;
+            z-index: 10;
+            position: relative;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+        
+        .bell-decoration::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            width: 80%;
+            height: 4px;
+            background-color: #b8860b;
+            border-radius: 2px;
+        }
+
+        .bell-decoration::before {
+             content: '';
+            position: absolute;
+            bottom: 15%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 8px;
+            height: 8px;
+            background-color: #555;
+            border-radius: 50%;
+        }
+
+        .back-btn {
+            background-color: #dd0000;
+            color: white;
+            border: 4px solid white;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-family: inherit;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+            transition: transform 0.2s, background-color 0.2s;
+            text-shadow: none;
+        }
+
+        .back-btn:hover {
+            background-color: #ff3333;
+            transform: scale(1.1);
+        }
+
+        @keyframes doraMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bell-decoration"></div>
+    <h1>Wilkam sa mundo ni durimon</h1>
+    
+    <button class="back-btn" onclick="history.back()">Pabalik sa Mundo ng mga Tao</button>
+</body>
+</html>
